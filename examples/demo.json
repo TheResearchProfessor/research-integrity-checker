@@ -1,0 +1,24 @@
+{
+  "raw_data": "../data/synthetic_raw.csv",
+  "summary_claims": "../data/synthetic_claims.csv",
+  "references": "../data/synthetic_references.csv",
+  "missing_policy": "error",
+  "statistical_claims": [
+    {
+      "check_id": "Results-paragraph-2",
+      "group_a": "Control",
+      "group_b": "Treatment",
+      "method": "welch",
+      "design": "independent",
+      "assumptions_confirmed": true,
+      "reported_p": 0.001,
+      "operator": "<",
+      "decimals": 3
+    }
+  ],
+  "reporting_checklist": {
+    "experimental_unit": {"status": "present", "location": "Synthetic methods, paragraph 1"},
+    "sample_size": {"status": "missing"},
+    "ethics_if_applicable": {"status": "not_applicable", "rationale": "Entire example is synthetic, with no human or animal observations"}
+  }
+}

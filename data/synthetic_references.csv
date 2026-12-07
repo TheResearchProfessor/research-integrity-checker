@@ -1,0 +1,4 @@
+reference_id,doi,title,year
+example-1,10.99999/synthetic-example,SYNTHETIC reference for offline testing only,2026
+example-duplicate,https://doi.org/10.99999/synthetic-example,SYNTHETIC duplicate example,2026
+example-invalid,not-a-doi,SYNTHETIC invalid identifier,2026

@@ -1,0 +1,13 @@
+sample_id,group,value,unit
+A01,Control,1,mg/L
+A02,Control,2,mg/L
+A03,Control,3,mg/L
+A04,Control,4,mg/L
+A05,Control,5,mg/L
+A06,Control,6,mg/L
+B01,Treatment,3,mg/L
+B02,Treatment,4,mg/L
+B03,Treatment,5,mg/L
+B04,Treatment,6,mg/L
+B05,Treatment,7,mg/L
+B06,Treatment,8,mg/L

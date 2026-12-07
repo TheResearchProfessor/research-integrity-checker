@@ -1,0 +1,9 @@
+claim_id,group,metric,reported,unit,decimals,event_value
+Table1-Control-n,Control,n,6,count,0,
+Table1-Control-mean,Control,mean,3.50,mg/L,2,
+Table1-Control-SD,Control,sd,1.87,mg/L,2,
+Table1-Treatment-n,Treatment,n,8,count,0,
+Table1-Treatment-mean,Treatment,mean,5.80,mg/L,2,
+Table1-Treatment-units,Treatment,mean,5.50,ug/L,2,
+Table1-unknown-group,MissingGroup,mean,10,mg/L,1,
+Table1-Control-event,Control,percentage,16.7,%,1,6
